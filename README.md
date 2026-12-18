@@ -1,4 +1,4 @@
-# Agency attribution to AI in journalistic headlines – Data and code
+# Artificial agency in reflexive journalistic discourse
 
 This repository contains the data and code supporting a manuscript currently under peer review. Author information has been removed to preserve anonymity.
 
