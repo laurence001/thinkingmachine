@@ -21,11 +21,9 @@ Headlines were collected manually from Google News, using equivalent queries in 
 - **Attributed agency**: AI given human-like properties
 - **Mythification**: overall coding, with five modalities (performing, substituting, augmentation, authority, infrastructure)
 
-Only metadata and headlines are shared. Full articles are not redistributed.
-
 ## Usage
 
-The script is written for Google Colab and can also run locally (Python 3, pandas, scipy, statsmodels, matplotlib, openpyxl).
+The script is written for Google Colab and can also run locally.
 
 1. Open `thinking_machine.py` in Colab.
 2. Run the first cell and upload `corpus.xlsx` when prompted.
